@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jeiyi\\Desktop\\hw_1127\\hw_1127\\hw_P19\\hw_P19\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDCEC160-1ECC-4AF3-9D37-ED8832FC455F}|hw_P19\\hw_P19.vcxproj|C:\\Users\\jeiyi\\Desktop\\hw_1127\\hw_1127\\hw_P19\\source\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.c",
+              "DocumentMoniker": "C:\\Users\\jeiyi\\Desktop\\hw_1127\\hw_1127\\hw_P19\\source\\main.c",
+              "RelativeDocumentMoniker": "..\\source\\main.c",
+              "ToolTip": "C:\\Users\\jeiyi\\Desktop\\hw_1127\\hw_1127\\hw_P19\\source\\main.c",
+              "RelativeToolTip": "..\\source\\main.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-27T13:09:05.96Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
